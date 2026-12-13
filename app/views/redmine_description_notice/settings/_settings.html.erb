@@ -1,0 +1,47 @@
+<%# Administration -> Plugins -> Description Notice -> Configure %>
+<fieldset class="box tabular">
+  <legend><%= l :label_description_notice_general %></legend>
+
+  <p>
+    <%= hidden_field_tag 'settings[enabled]', '0' %>
+    <%= check_box_tag 'settings[enabled]', '1', RedmineDescriptionNotice.setting('enabled') == '1' %>
+    <%= content_tag :label, l(:label_enabled), for: 'settings_enabled' %>
+  </p>
+
+  <p>
+    <%= content_tag :label, l(:label_top_text), for: 'settings_top_text' %>
+    <%= text_field_tag 'settings[top_text]', RedmineDescriptionNotice.setting('top_text'), size: 80 %>
+    <em class="info"><%= l :text_top_blank_hint %></em>
+  </p>
+
+  <p>
+    <%= content_tag :label, l(:label_bottom_text), for: 'settings_bottom_text' %>
+    <%= text_field_tag 'settings[bottom_text]', RedmineDescriptionNotice.setting('bottom_text'), size: 80 %>
+    <em class="info"><%= l :text_bottom_blank_hint %></em>
+  </p>
+</fieldset>
+
+<fieldset class="box tabular">
+  <legend><%= l :label_description_notice_styling %></legend>
+
+  <p>
+    <%= content_tag :label, l(:label_text_color), for: 'settings_text_color' %>
+    <%= text_field_tag 'settings[text_color]', RedmineDescriptionNotice.setting('text_color'), size: 20 %>
+    <em class="info"><%= l :hint_color %></em>
+  </p>
+
+  <p>
+    <%= content_tag :label, l(:label_background_color), for: 'settings_background_color' %>
+    <%= text_field_tag 'settings[background_color]', RedmineDescriptionNotice.setting('background_color'), size: 20 %>
+    <em class="info"><%= l :hint_background_color %></em>
+  </p>
+
+  <p>
+    <%= content_tag :label, l(:label_scope), for: 'settings_scope' %>
+    <%= select_tag 'settings[scope]',
+                   options_for_select([[l(:label_scope_all), 'all'],
+                                       [l(:label_scope_issues), 'issues']],
+                                      RedmineDescriptionNotice.setting('scope')) %>
+    <em class="info"><%= l :hint_scope %></em>
+  </p>
+</fieldset>
