@@ -12,7 +12,7 @@
 Please do **not** open a public GitHub issue for security reports.
 
 - Use GitHub **Private vulnerability reporting**:
-  <https://github.com/SentinelCrafts/redmine_description_notice/security/advisories/new>
+  <https://github.com/VigilantCraft/redmine_description_notice/security/advisories/new>
 - Or contact the maintainer directly (see the repository profile).
 
 You will get an acknowledgement within **7 days** and a status update at
@@ -26,10 +26,10 @@ schema, no controller, no JavaScript and no external network traffic.
 
 Attack surface worth reporting:
 
-* CSS or HTML injection through the settings values (the plugin escapes
+- CSS or HTML injection through the settings values (the plugin escapes
   `content:` strings and strips non-color characters from color fields -
   bypasses are in scope),
-* unexpected exposure of the notice on pages outside the configured scope.
+- unexpected exposure of the notice on pages outside the configured scope.
 
 Anything beyond that (Redmine core or other plugins) belongs to the
 respective upstream projects: <https://www.redmine.org/projects/redmine/issues>

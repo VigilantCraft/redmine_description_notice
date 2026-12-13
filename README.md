@@ -72,7 +72,7 @@ roll back.
 
 Pull requests are welcome - the plugin is intentionally small, so please
 keep changes KISS. Bug reports and feature ideas go to
-[GitHub Issues](https://github.com/SentinelCrafts/redmine_description_notice/issues).
+[GitHub Issues](https://github.com/VigilantCraft/redmine_description_notice/issues).
 
 ## Security
 
